@@ -1,0 +1,12 @@
+### TEST CREATE COSTUME
+POST http://localhost:5000/api/costumes
+Content-Type: application/json
+
+{
+  "namaKarakter": "Naruto",
+  "event": "Anime",
+  "bahan": "Kain Drill",
+  "deskripsi": "Kostum Naruto lengkap",
+  "foto": "https://example.com/naruto.jpg",
+  "kontakSeller": "08123456789"
+}
