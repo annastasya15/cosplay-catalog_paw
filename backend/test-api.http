@@ -10,3 +10,31 @@ Content-Type: application/json
   "foto": "https://example.com/naruto.jpg",
   "kontakSeller": "08123456789"
 }
+### REGISTER ADMIN
+POST http://localhost:5000/api/users/register
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin123",
+  "role": "admin"
+}
+
+### REGISTER USER
+POST http://localhost:5000/api/users/register
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "password": "user123",
+  "role": "user"
+}
+
+### LOGIN USER
+POST http://localhost:5000/api/users/login
+Content-Type: application/json
+
+{
+  "username": "user1",
+  "password": "user123"
+}

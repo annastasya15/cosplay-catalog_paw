@@ -23,14 +23,17 @@ const costumeSchema = new mongoose.Schema(
       type: String, // nama file atau path lokal
       required: true,
     },
-    kontakSeller: {
+     kontakSeller: {
       type: String,
       required: true,
-    },
-    isWishlist: {
-      type: Boolean,
-      default: false,
-    },
+      validate: {
+        validator: function(v) {
+          // Validasi sederhana untuk nomor telepon
+          return /^[0-9+\-\s]+$/.test(v);
+        },
+        message: props => `${props.value} bukan nomor telepon yang valid!`
+      }
+    }
   },
   { timestamps: true }
 );

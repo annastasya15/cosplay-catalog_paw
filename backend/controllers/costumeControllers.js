@@ -88,7 +88,7 @@ export const deleteCostume = async (req, res) => {
   }
 };
 
-// TOGGLE WISHLIST
+
 export const toggleWishlist = async (req, res) => {
   try {
     const costume = await Costume.findById(req.params.id);
